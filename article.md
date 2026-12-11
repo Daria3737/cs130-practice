@@ -10,14 +10,14 @@ Disclaimer: The year of publication will be of the book editions that Gutenberg 
 
 I started by creating a scatterplot of the year the book was published on the x-axis while including the number of times the book was downloaded on Gutenberg on the y-axis. This shows us if there is a correlation with when a book was published to how many times it was downloaded.  
 
-![image.png](attachment:bdc03d93-4909-4ce3-8f80-6c009f6b6559.png)
+![image.png](cs130final_image1.png)
 
 After observing the data, books published more recently seem to have more downloads than books published in earlier years. However, we might not be able to take away as strong a conclusion with this data since many books that Gutenberg has have specific editions' publications rather than their original. 
 
 ### Understanding the Text
 The Automated Readability Index estimates the U.S. grade level needed to understand a text based on word and sentence length, where higher scores indicate more complex reading material. In this scatterplot, the grade level for understanding the text is on the x-axis while the times downloaded is on the y-axis. 
 
-![image.png](attachment:f4cbda94-a21d-4632-b0aa-195c7814c38f.png)
+![image.png](cs130final_image2.png)
 
 We can see a decrease in times downloaded as a book's grade level of understanding becomes higher. This can tell us that many readers tend to prefer simpler books rather than denser and higher-level. 
 
