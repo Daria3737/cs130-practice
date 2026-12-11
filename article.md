@@ -22,7 +22,7 @@ In this section, we'll look at how well readers can understand the material in b
 We can see a decrease in times downloaded as a book's grade level of understanding becomes higher. This can tell us that many readers tend to prefer simpler books rather than denser and higher-level readings. 
 
 ### Sentiment Polarity
-Sentiment polarity measures the tone that the author uses throughout their book, whether the overall emotions are more positive, negative, or neutral. I used another scatterplot to analyze with a black line through (0,0), which is where a book would be considered to have a neutral tone.
+Sentiment polarity measures the tone that the author uses throughout their book, whether the overall emotions are more positive, negative, or neutral. I used another scatterplot to analyze with a black dashed line through (0,0), which is where a book would be considered to have a neutral tone.
 
 ![image.png](cs130final_image3.png)
 
