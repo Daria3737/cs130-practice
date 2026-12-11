@@ -30,6 +30,4 @@ From the data, it appears that most books have a positive tone to them and thus 
 
 ## Conclusion
 
-After analyzing the datasets, we can conclude that certain books that rank higher on Gutenberg tend to be neutral toned, easy to read and published in more recent times, considering those published might be revised editions rather than originals. However, we cannot make factual statements regarding their success as a whole nor give a good argument on why some books might not be as successful besides being more complex and older. 
-
-Overall, we would need to do more research to come to a conclusion on why some books do better than others, but on the surface level we can make some connections with a book's year of publication, its cognitive requirements, and its sentiment polarity when comparing to its level of success. 
+After analyzing the datasets, we can conclude that certain books that rank higher on Gutenberg tend to be positive toned, easy to read and published in more recent times, considering those published might be revised editions rather than originals. However, we cannot make any definite decisions on why some books do better than others with only this data. Overall, we would need to do more research to come to a solid conclusion. On the surface level, though, we can make some connections with a book's year of publication, its cognitive requirements, and its sentiment polarity when comparing to its level of success. 
