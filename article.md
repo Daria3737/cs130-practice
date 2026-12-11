@@ -1,6 +1,6 @@
-# The Correlation Between Classic Books That Succeed on Gutenberg Versus Those That Don't
+# Is There A Correlation Between Classic Books That Succeed on Gutenberg Versus Those That Don't?
 
-Gutenberg is an online free library, containing over 75,000 ebooks that can be downloaded and enjoyed. While there is a wide range of popularity throughout Gutenberg's library, there are some books that succeed tremendously while others don't. By "succeed," I mean the number of times the books were downloaded, which gives them a higher ranking on Gutenberg; there are books that get downloaded thousands of times, while others aren't downloaded at all. Why is that? 
+Gutenberg is an online free library, containing over 75,000 ebooks that can be downloaded and enjoyed. While there is a wide range of popularity throughout Gutenberg's library, there are some books that succeed tremendously while others hardly get read. By "succeed," I mean the number of times the books were downloaded, which gives them a higher ranking on Gutenberg; there are books that get downloaded thousands of times, while others aren't downloaded at all. Why is that? 
 
 ## Why do some books do better than others? 
 This analysis will be looked at through the statistics of the top 1000 most polular books on Gutenberg. There are three main components I want to compare and analyze with the number of times a book was downloaded: The year of publication, understanding of the text, and the sentiment polarity. By delving into each of these topics, we'll gain some insight on why some books are more popular than others.
