@@ -15,14 +15,14 @@ I started by creating a scatterplot of the year the books were published on the 
 After observing the data, books published more recently seem to have more downloads than books published in earlier years. However, we might not be able to make a strong claim with this data since many books that Gutenberg has have specific editions' publications rather than their original. 
 
 ### Understanding the Text
-The Automated Readability Index estimates the U.S. grade level needed to understand a text based on word and sentence length, where higher scores indicate more complex reading material. In this scatterplot, the grade level for understanding the text is on the x-axis while the times downloaded is on the y-axis. 
+In this section, we'll look at how well readers can understand the material in books. The Automated Readability Index estimates the U.S. grade level needed to understand a text based on word and sentence length, where higher scores indicate more complex reading material. In this scatterplot, the grade level for understanding the text is on the x-axis while the times downloaded is on the y-axis. 
 
 ![image.png](cs130final_image2.png)
 
-We can see a decrease in times downloaded as a book's grade level of understanding becomes higher. This can tell us that many readers tend to prefer simpler books rather than denser and higher-level. 
+We can see a decrease in times downloaded as a book's grade level of understanding becomes higher. This can tell us that many readers tend to prefer simpler books rather than denser and higher-level readings. 
 
 ### Sentiment Polarity
-Sentiment polarity measures the tone that the author uses throughout the book, whether the emotions are more positive, negative, or neutral. I used another scatterplot to analyze with a black line through (0,0), which is where a book would be considered to have a neutral tone.
+Sentiment polarity measures the tone that the author uses throughout their book, whether the overall emotions are more positive, negative, or neutral. I used another scatterplot to analyze with a black line through (0,0), which is where a book would be considered to have a neutral tone.
 
 ![image.png](cs130final_image3.png)
 
