@@ -26,11 +26,10 @@ Sentiment polarity measures the tone that the author uses throughout their book,
 
 ![image.png](cs130final_image3.png)
 
-It appears that there isn't a strong correlation between a book's tone and how many times it's downloaded; there are mainly neutral to positive books, but only a handful of those were downloaded often. The rest seem to be downloaded around the same amount of times as the few negative ones. 
-
+From the data, it appears that most books have a positive tone to them and thus those are the ones that are downloaded the most. There are however a few that don't seem to be downloaded more than the negative books; with that being said, I think that the tone of the book might not be as important to the reader's interest as its content itself might be. 
 
 ## Conclusion
 
-After reading the datasets, we can conclude that certain books that rank higher on Gutenberg tend to be neutral toned, easy to read and published in more recent times, considering those published might be revised editions rather than originals. However, we cannot make factual statements regarding their success as a whole nor give a good argument on why some books might not be as successful besides being more complex and older. 
+After analyzing the datasets, we can conclude that certain books that rank higher on Gutenberg tend to be neutral toned, easy to read and published in more recent times, considering those published might be revised editions rather than originals. However, we cannot make factual statements regarding their success as a whole nor give a good argument on why some books might not be as successful besides being more complex and older. 
 
 Overall, we would need to do more research to come to a conclusion on why some books do better than others, but on the surface level we can make some connections with a book's year of publication, its cognitive requirements, and its sentiment polarity when comparing to its level of success. 
