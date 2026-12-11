@@ -12,7 +12,7 @@ I started by creating a scatterplot of the year the books were published on the 
 
 ![image.png](cs130final_image1.png)
 
-After observing the data, books published more recently seem to have more downloads than books published in earlier years. However, we might not be able to take away as strong a conclusion with this data since many books that Gutenberg has have specific editions' publications rather than their original. 
+After observing the data, books published more recently seem to have more downloads than books published in earlier years. However, we might not be able to make a strong claim with this data since many books that Gutenberg has have specific editions' publications rather than their original. 
 
 ### Understanding the Text
 The Automated Readability Index estimates the U.S. grade level needed to understand a text based on word and sentence length, where higher scores indicate more complex reading material. In this scatterplot, the grade level for understanding the text is on the x-axis while the times downloaded is on the y-axis. 
