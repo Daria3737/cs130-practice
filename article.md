@@ -8,7 +8,7 @@ This analysis will be looked at through the statistics of the top 1000 most polu
 ### Year of Publication
 First off, for this data, the year of publication will be of the book editions that Gutenberg has in its library; for some books that were revised at a later date, these publications might not seem accurate to their original. 
 
-I started by creating a scatterplot of the year the book was published on the x-axis while including the number of times the book was downloaded on Gutenberg on the y-axis. This shows us if there is a correlation with when a book was published to how many times it was downloaded.  
+I started by creating a scatterplot of the year the books were published on the x-axis while including the number of times the books were downloaded on Gutenberg on the y-axis. This shows us if there is a correlation with when a book was published to how many times it was downloaded.  
 
 ![image.png](cs130final_image1.png)
 
