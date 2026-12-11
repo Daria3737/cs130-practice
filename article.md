@@ -24,7 +24,7 @@ We can see a decrease in times downloaded as a book's grade level of understandi
 ### Sentiment Polarity
 Sentiment polarity measures the tone that the author uses throughout the book, whether the emotions are more positive, negative, or neutral. I used another scatterplot to analyze with a black line through (0,0), which is where a book would be considered to have a neutral tone.
 
-![image.png](attachment:c7c17f9b-9674-44df-813f-e5e568fef716.png)
+![image.png](cs130final_image3.png)
 
 It appears that there isn't a strong correlation between a book's tone and how many times it's downloaded; there are mainly neutral to positive books, but only a handful of those were downloaded often. The rest seem to be downloaded around the same amount of times as the few negative ones. 
 
