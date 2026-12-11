@@ -35,8 +35,6 @@
 
 - I wanted to make a graph to see the correlation between the number of times a book was downloaded vs. its publication year, but when I put in classics.csv into my coding, there were only 20 out of the 38 columns visible, and the one I needed wasn't one of the ones I was given; I could still access the data I needed, but couldn't through the DataFrame and so had to blindly change names and use it without seeing it organized in a DataFrame
 
-- I ran into the same issue when accessing the sentiments_polarity column, where I couldn't see it in the DataFrame yet could access it when renaming and turning its data into visuals
-
 - I originally wanted to use the data of the book author's death to see if there was a correlation with it being published after they passed, if it was successful during their life or only afterwards, etc. However, I couldn't use this idea since so many of Gutenberg's books were revisions that had later publication dates that would be inconsistent with comparing their author's deaths
 
 - I wanted to use a histogram on one of my visuals but still needed that aspect of comparing with a second component. Due to my limit of understanding as well as not wanting to overcomplicate a graph, I decided to use another scatterplot, this time with a vertical line to add more detail and variety
