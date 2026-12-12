@@ -1,4 +1,4 @@
-# Is There A Correlation Between Classic Books That Succeed on Gutenberg Versus Those That Don't?
+# Why Are Some Classic Books on Gutenberg More Popular Than Others?
 
 Gutenberg is an online free library, containing over 75,000 ebooks that can be downloaded and enjoyed. While there is a wide range of popularity throughout Gutenberg's library, there are some books that succeed tremendously while others hardly get read. By "succeed," I mean the number of times the books were downloaded, which gives them a higher ranking on Gutenberg; there are books that get downloaded thousands of times, while others aren't downloaded at all. Why is that? 
 
